@@ -1,20 +1,20 @@
 {
-  "name": "antsibull_fileutils",
-  "package": "antsibull-fileutils",
-  "version": "1.0.0",
-  "title": "مكتبة antsibull_fileutils — مكتبة antsibull_fileutils للغة APL للغة APL",
-  "description": "مكتبة antsibull_fileutils للغة APL. كلمات عربية للغة APL تلف حزمة antsibull_fileutils.",
-  "entry": "antsibull_fileutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "antsibull-fileutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "antsibull_fileutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-antsibull_fileutils"
+ "name": "antsibull_fileutils",
+ "package": "antsibull-fileutils",
+ "version": "1.0.0",
+ "title": "مكتبة antsibull_fileutils للغة APL",
+ "description": "مكتبة antsibull_fileutils للغة APL. كلمات عربية للغة APL تلف حزمة antsibull_fileutils.",
+ "entry": "antsibull_fileutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "antsibull-fileutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "antsibull_fileutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-antsibull_fileutils"
 }
